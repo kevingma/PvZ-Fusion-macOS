@@ -1,0 +1,36 @@
+state
+key 6
++0.1
+keyup 6
++0.4
+state
+key 6
++0.1
+keyup 6
++0.4
+state
+key 6
++0.1
+keyup 6
++0.4
+state
+key 6
++0.1
+keyup 6
++0.4
+state
+key 6
++0.1
+keyup 6
++0.4
+state
+key 53
++0.1
+keyup 53
++0.4
+state
+key 6
++0.1
+keyup 6
++0.4
+state
