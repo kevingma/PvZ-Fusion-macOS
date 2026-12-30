@@ -1,0 +1,33 @@
+PvZ Fusion for Mac and iPhone
+https://github.com/ganiyevuz/PvZ-Fusion-macOS
+
+macOS & iOS port by Jakhongir Ganiev
+https://jakhongir.dev · https://github.com/ganiyevuz
+
+If you share this app, or use or modify the port in your own project, credit
+Jakhongir Ganiev (jakhongir.dev) and link to
+https://github.com/ganiyevuz/PvZ-Fusion-macOS.
+The port is MIT-licensed: keep its license with any copy
+(PvZ Fusion.app/Contents/Resources/Licenses/LICENSE.txt).
+
+Also thanks to
+- PvZ Fusion: the original Chinese fan-made game, by its authors. All game
+  content and assets belong to them.
+- English translation: silvershadowkat
+  https://github.com/silvershadowkat/pvzf-android-translation
+- ELF loader: based on ChanseyIsTheBest's Nintendo Switch port
+  (https://github.com/ChanseyIsTheBest/pvz_fusion_en_nx) and the so_util
+  loader by Andy Nguyen and fgsfds.
+- Graphics: ANGLE (BSD-3-Clause). Window, input and sound output: SDL2 (zlib).
+  On iPhone the port's own layer over Apple's OpenGL ES, UIKit and audio
+  units does these.
+- Hide Metal Objects and Fusion Shortcuts: from the PC "Blooms_QOL" mod by
+  Blooms.
+
+Music played with View > Fan Music (always, on iPhone), the PC mods' music pack:
+Main Menu, Zen Garden - Starry Ceiling, GarZen Flora by Rollerlhite @ https://www.youtube.com/watch?v=aBj1MfvnHPE
+Adventure Music - Lumi-Lawn (Day), Undead of the Night (Night), GhOuL pOoL (Pool), Mortemlights (Fog), Praize the Hills (Roof), Brainless Wit, Steamroller, "Boss2" by Xabdi @ https://youtube.com/playlist?list=PLuKXe1tVSw8Sh4K5qrUn65gbRaVNTeqjs&si=heuMbZmlYoAGUf6M
+Everything Else - Original Game Soundtrack by Laura Shigihara @ https://www.youtube.com/playlist?list=PLBO2h-GzDvIbpXmK3uTNi6Fe_SE5sTFLY
+
+Plants vs. Zombies is a trademark of Electronic Arts. This is an unofficial
+fan project and is not affiliated with PopCap or EA.

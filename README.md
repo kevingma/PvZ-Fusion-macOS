@@ -4,7 +4,21 @@ This is a fork of [ganiyevuz/PvZ-Fusion-macOS](https://github.com/ganiyevuz/PvZ-
 
 ![A level with a Peashooter held: every square where it can fuse is lit up and names the result](screenshots/fusion-helper.jpg)
 
-There is no ready-made app to download here. The game's files belong to its authors, so this repository holds only the code, and one script builds the app on your Mac from the official downloads.
+## Install
+
+You need a Mac with Apple silicon (M1 or later), macOS 12 or later and about 2 GB of free space.
+
+1. Download **[PvZ-Fusion-Installer.zip](https://github.com/kevingma/PvZ-Fusion-macOS/releases/latest/download/PvZ-Fusion-Installer.zip)** and double-click it to unzip it.
+2. Open **Install PvZ Fusion**. The first time, macOS says it can't check the app, because it isn't registered with Apple:
+   - **macOS 15 or later:** click **Done**, open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+   - **macOS 12 to 14:** right-click the app, choose **Open**, then **Open** again.
+3. Click **Install**, then **Play**.
+
+The installer downloads the game (about 730 MB) from where its English translators posted it, changes it to run on a Mac and puts **PvZ Fusion 4.2** in Applications. The game's files belong to their authors, so they aren't in this repository or in the installer.
+
+To update, quit the game and run the newest installer. It downloads only what changed and keeps your saves.
+
+**If you also play the original Mac port:** 4.2 installs beside it as a separate app, but both use the same saves, in `~/Library/Application Support/pvzf/pvzf-macos`. The first time, the installer puts a copy of them in `~/Library/Application Support`, in a folder called **PvZ Fusion save backup** and the date.
 
 ## What it adds
 
@@ -47,32 +61,6 @@ These are the game's own and haven't changed:
 | **F** | Full screen |
 | **Esc** | Menu |
 
-## Build it
-
-You need a Mac with Apple silicon, macOS 12 or later, about 5 GB of free space and [Homebrew](https://brew.sh).
-
-1. Download version **4.0.5-release-4** of the original port from [its releases page](https://github.com/ganiyevuz/PvZ-Fusion-macOS/releases/tag/v4.0.5-release-4) and drag **PvZ Fusion** into Applications. The script takes the launcher, libraries and music from it and leaves it as it is.
-2. Install Apple's command line tools and SDL2:
-
-   ```bash
-   xcode-select --install
-   brew install sdl2
-   ```
-
-3. Get this repository and run the script. The first time, it downloads about 1.6 GB.
-
-   ```bash
-   git clone https://github.com/kevingma/PvZ-Fusion-macOS.git
-   cd PvZ-Fusion-macOS
-   ./build.sh
-   ```
-
-4. Drag `build/PvZ Fusion 4.2.app` into Applications.
-
-It installs beside the original as a separate app, but **both use the same saves**, in `~/Library/Application Support/pvzf/pvzf-macos`. Copy that folder somewhere safe before you first open 4.2.
-
-If the original isn't in Applications, give its place: `./build.sh "/path/to/PvZ Fusion.app"`.
-
 ## Known limits
 
 - It has been played on one Mac, mostly in the early Adventure levels. Later levels and the special modes are less tested. In a mini-game without seed packets, the number keys and C are left alone.
@@ -80,32 +68,52 @@ If the original isn't in Applications, give its place: `./build.sh "/path/to/PvZ
 - The update check at start is turned off for this app, because it would offer the original 4.0.5.
 - This fork is for the Mac only. For iPhone, use the original.
 
+## Build it yourself
+
+Only needed if you want to change the mod. You need [Homebrew](https://brew.sh), Apple's command line tools and about 3 GB of free space.
+
+```bash
+xcode-select --install
+brew install sdl2
+git clone https://github.com/kevingma/PvZ-Fusion-macOS.git
+cd PvZ-Fusion-macOS
+./build.sh
+```
+
+This makes `build/PvZ Fusion 4.2.app`. `./release.sh` also makes the installer, `build/PvZ-Fusion-Installer.zip`.
+
 ## How it works
 
 `build.sh` does four things:
 
-1. Downloads the Android version of 4.2 and the English text, and checks each file's checksum.
+1. Downloads the parts it needs of the English Android version of 4.2, and the fan music, and checks each file's checksum (`tools/fetch.py`, `tools/sources.json`).
 2. Converts the game's engine. Android code uses a processor register that macOS keeps for itself, so `tools/convert_engine.py` rewrites each use of it.
 3. Points the original launcher at the places that moved in 4.2 and makes it load the add-on (`tools/patch_launcher.py`), and writes the new keys into the game's labels (`tools/relabel.py`).
 4. Compiles the add-on in `src/`. It finds the game's functions by name, so if a later version drops something it needs, that part turns itself off.
+
+`release.sh` compares the finished app with the downloads and keeps only the differences, as small patches. The installer downloads the same files, applies the patches and checks that every file matches the finished app, so it needs no developer tools.
 
 | File | What's in it |
 |---|---|
 | `src/keys.c` | Keys, game speed, automatic upgrades, pausing |
 | `src/extras.h` | Everything drawn on screen, picking the next plant, the Settings box |
 | `src/layout.h` | Which keys moved, and the sizes and positions of what's drawn |
-| `test/` | Plays the built app out of sight in its own save folder: `test/run.sh test/enter.txt test/speed.txt`. The steps in `enter.txt` expect a save that already has a player name. |
+| `installer/` | The installer: `Setup.swift` does the work, `Window.swift` is its window |
+| `port/` | The original port's launcher, its libraries (SDL2 and ANGLE), and their licenses and credits |
+| `test/run.sh` | Plays the built app out of sight in its own save folder: `test/run.sh test/enter.txt test/speed.txt`. The steps in `enter.txt` expect a save that already has a player name. |
+| `test/installer.sh` | Runs the installer in throwaway folders, with and without internet |
 
 ## Credits
 
 - **Mac port**: Jakhongir Ganiev ([jakhongir.dev](https://jakhongir.dev), [@ganiyevuz](https://github.com/ganiyevuz)), [PvZ-Fusion-macOS](https://github.com/ganiyevuz/PvZ-Fusion-macOS). The launcher this fork builds on is theirs.
 - **PvZ Fusion**: the original Chinese fan-made game, by its authors. All game content and assets belong to them.
-- **English translation**: [silvershadowkat/pvzf-android-translation](https://github.com/silvershadowkat/pvzf-android-translation), and for the 4.2 text [Tproplay/Pvz-Fusion-Translation-Lite](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite).
+- **English translation**: the 4.2 Android version is from [Tproplay/Pvz-Fusion-Translation-Lite](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite), with text from [Teyliu/PVZF-Translation](https://github.com/Teyliu/PVZF-Translation), which is under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This fork changes the key names in that text.
 - **ELF loader** in the port: based on the Nintendo Switch port [ChanseyIsTheBest/pvz_fusion_en_nx](https://github.com/ChanseyIsTheBest/pvz_fusion_en_nx), with code by Andy Nguyen and fgsfds.
-- **Music and the View menu extras** in the port: see [the original's credits](https://github.com/ganiyevuz/PvZ-Fusion-macOS#credits).
+- **Fan music**: by Rollerlhite, Xabdi and Laura Shigihara, downloaded from [Teyliu/PVZF-Translation](https://github.com/Teyliu/PVZF-Translation). [The full list](port/FanMusicCredits.txt).
+- **The View menu extras** in the port: see [the original's credits](https://github.com/ganiyevuz/PvZ-Fusion-macOS#credits).
 
 ## License
 
-The code here is under the [MIT license](LICENSE), like the port it comes from. It doesn't cover PvZ Fusion, its game files or its assets, which belong to their authors.
+The code here is under the [MIT license](LICENSE), like the port it comes from. SDL2 and ANGLE have [their own](port/Licenses). None of these cover PvZ Fusion, its game files or its assets, which belong to their authors.
 
-Plants vs. Zombies is a trademark of Electronic Arts. This is an unofficial fan project and is not affiliated with PopCap or EA.
+**This is an unofficial fan project, free and not for profit.** It isn't made, endorsed or supported by EA or PopCap. Plants vs. Zombies, its characters and its trademarks belong to Electronic Arts.

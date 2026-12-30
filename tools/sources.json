@@ -1,0 +1,299 @@
+[
+ {
+  "path": "game/lib_burst_generated.so",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67719,
+  "length": 85857,
+  "deflate": true,
+  "size": 286624,
+  "sha256": "dbf461ca411d33e8f282092f66c786f002c13eff4dcceb5fb69c02fcd1e52e45"
+ },
+ {
+  "path": "game/libil2cpp.so",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 153632,
+  "length": 23293440,
+  "deflate": true,
+  "size": 85838928,
+  "sha256": "e98ff90b50c6ec3cea53cfe172b1aa86753423157278ef4af632e8e8d2f11f62"
+ },
+ {
+  "path": "game/libmain.so",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 23447126,
+  "length": 2551,
+  "deflate": true,
+  "size": 6736,
+  "sha256": "651ae221c6e14b37e5688d73fdca2e1d1c6609e026e8aa7fba12633005f7ef26"
+ },
+ {
+  "path": "game/libunity.so",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 23449732,
+  "length": 8197272,
+  "deflate": true,
+  "size": 18729136,
+  "sha256": "9b504c8a5a86ae9f8afa951ada138c1bd79ff38b184a59044bd9fe0d7e409332"
+ },
+ {
+  "path": "game/assets/bin/Data/Managed/Metadata/global-metadata.dat",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 62644319,
+  "length": 4692947,
+  "deflate": true,
+  "size": 16838541,
+  "sha256": "1386bb4faccab6346b5f86ace5c945308c7812f996cb32ebe719c181a10dd476"
+ },
+ {
+  "path": "game/assets/bin/Data/Managed/Resources/Newtonsoft.Json.dll-resources.dat",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67337363,
+  "length": 321,
+  "deflate": true,
+  "size": 900,
+  "sha256": "531de49e73ddea25554c9f656f54da2a665946f3fec57048e0cfe3b9e49b03f8"
+ },
+ {
+  "path": "game/assets/bin/Data/Managed/Resources/System.Data.dll-resources.dat",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67337777,
+  "length": 7957,
+  "deflate": true,
+  "size": 93718,
+  "sha256": "98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49"
+ },
+ {
+  "path": "game/assets/bin/Data/Managed/Resources/System.Drawing.dll-resources.dat",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67345830,
+  "length": 9716,
+  "deflate": true,
+  "size": 25453,
+  "sha256": "7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255"
+ },
+ {
+  "path": "game/assets/bin/Data/Managed/Resources/mscorlib.dll-resources.dat",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67355636,
+  "length": 126076,
+  "deflate": true,
+  "size": 337563,
+  "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f"
+ },
+ {
+  "path": "game/assets/bin/Data/RuntimeInitializeOnLoads.json",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67481787,
+  "length": 578,
+  "deflate": true,
+  "size": 2419,
+  "sha256": "724e12c074a0d847617268eff332cd6d344f99ce4ef6fe0415acfa90fc1a993b"
+ },
+ {
+  "path": "game/assets/bin/Data/ScriptingAssemblies.json",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67482435,
+  "length": 891,
+  "deflate": true,
+  "size": 3932,
+  "sha256": "faa1939a885c824e2f3145b9d4af56aff2880a48b00db417b5b8dddb88951a74"
+ },
+ {
+  "path": "game/assets/bin/Data/boot.config",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67483383,
+  "length": 139,
+  "deflate": true,
+  "size": 171,
+  "sha256": "4144772c118d579e074b039e2977c7334786346b77e2b8c7b5465d3ab1751a26"
+ },
+ {
+  "path": "game/assets/bin/Data/data.unity3d",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 67483580,
+  "length": 554811956,
+  "deflate": false,
+  "size": 554811956,
+  "sha256": "90fcb8213a26db40bd7478760909730277b919cab8e7724c8f69ff68db442527"
+ },
+ {
+  "path": "game/assets/bin/Data/resources.resource",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 622295600,
+  "length": 47130272,
+  "deflate": false,
+  "size": 47130272,
+  "sha256": "bf93bb64f3ec34a9862bf340faa474aaf7dc183873774478f5183af3c379170e"
+ },
+ {
+  "path": "game/assets/bin/Data/unity default resources",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 669425941,
+  "length": 291714,
+  "deflate": true,
+  "size": 1121184,
+  "sha256": "a9a74ab363888de3ea14ef01e780f851a395d4c6f5d5bcebad74a2a3e4785d16"
+ },
+ {
+  "path": "game/assets/bin/Data/unity_app_guid",
+  "url": "https://github.com/Tproplay/Pvz-Fusion-Translation-Lite/releases/download/v4.2/PvZ-Fusion-4.2-English-Android.apk",
+  "offset": 669717715,
+  "length": 38,
+  "deflate": true,
+  "size": 36,
+  "sha256": "01588f8f362002252b82a59fb3f9d1d9c30f5528cb76da3c7c5ffa9db3624563"
+ },
+ {
+  "path": "music/Battle.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Battle.mp3",
+  "offset": 0,
+  "length": 1945029,
+  "deflate": false,
+  "size": 1945029,
+  "sha256": "e6520ac2e8e40d16c306593e617acf4b04d5738d911332e66b1bcad4088fdc31"
+ },
+ {
+  "path": "music/Boss2.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Boss2.mp3",
+  "offset": 0,
+  "length": 7230693,
+  "deflate": false,
+  "size": 7230693,
+  "sha256": "1244f357f75a48a216b7b0dee6de455909748f71dd6ecd580f183c9db7da3dfc"
+ },
+ {
+  "path": "music/Day.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Day.mp3",
+  "offset": 0,
+  "length": 5122088,
+  "deflate": false,
+  "size": 5122088,
+  "sha256": "9be3ea7d8a95267ff5b2271a8ff5dea25e886cc62f7a990fc29b6fdb6cd7fc11"
+ },
+ {
+  "path": "music/Day_drum.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Day_drum.mp3",
+  "offset": 0,
+  "length": 5122088,
+  "deflate": false,
+  "size": 5122088,
+  "sha256": "69e2b72d8d7df8d28d9659ddd5207e9768ebb6838a73a3645134bd5d69ca8a12"
+ },
+ {
+  "path": "music/Fog.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Fog.mp3",
+  "offset": 0,
+  "length": 9225403,
+  "deflate": false,
+  "size": 9225403,
+  "sha256": "96dbafdee88c863240d1e3b7a38b10a220c40742af17b560e29903227b91fb12"
+ },
+ {
+  "path": "music/Fog_drum.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Fog_drum.mp3",
+  "offset": 0,
+  "length": 9225403,
+  "deflate": false,
+  "size": 9225403,
+  "sha256": "54c1187e0511bd1489f8126d595c78ef5277d4ce2e0701fb31de3282e67d832a"
+ },
+ {
+  "path": "music/IZ.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/IZ.mp3",
+  "offset": 0,
+  "length": 4956995,
+  "deflate": false,
+  "size": 4956995,
+  "sha256": "9b88de305eaa6465818646e6d0efb9ddab7cd11ce94fd4b643f403d27c9c12f2"
+ },
+ {
+  "path": "music/Night.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Night.mp3",
+  "offset": 0,
+  "length": 6681076,
+  "deflate": false,
+  "size": 6681076,
+  "sha256": "363f360843c20d8495de4beccfeecd8e4f54403c9d3e1744d40f5037a198303e"
+ },
+ {
+  "path": "music/Night_drum.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Night_drum.mp3",
+  "offset": 0,
+  "length": 6890056,
+  "deflate": false,
+  "size": 6890056,
+  "sha256": "73aad4d298744b7f2cb18854563c612b38649b5b6583fc4e38830236c9c4be97"
+ },
+ {
+  "path": "music/Pool.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Pool.mp3",
+  "offset": 0,
+  "length": 7682088,
+  "deflate": false,
+  "size": 7682088,
+  "sha256": "46b2e96293d68ebe13f8f140868c6619f8b6c5871cf3e9d45968a18252920bc1"
+ },
+ {
+  "path": "music/Pool_drum.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Pool_drum.mp3",
+  "offset": 0,
+  "length": 7682088,
+  "deflate": false,
+  "size": 7682088,
+  "sha256": "06e659c420faa0ec0475654852e8c2df57dacce05c1378a0dfde0918c1d69376"
+ },
+ {
+  "path": "music/Roof.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Roof.mp3",
+  "offset": 0,
+  "length": 5336293,
+  "deflate": false,
+  "size": 5336293,
+  "sha256": "14fb532a2571c9c20c98227281390a66f1c0d1ca97a8e7f1dd40857127cf7894"
+ },
+ {
+  "path": "music/Roof_drum.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Roof_drum.mp3",
+  "offset": 0,
+  "length": 5336293,
+  "deflate": false,
+  "size": 5336293,
+  "sha256": "fef01334f5b344c4064977858bce6642ebc0abca88b315d29d066e5515e7d2e8"
+ },
+ {
+  "path": "music/Roof_pre.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/Roof_pre.mp3",
+  "offset": 0,
+  "length": 2341,
+  "deflate": false,
+  "size": 2341,
+  "sha256": "f2efd9fa0731366b841985b2318972530d11146a36ee442c640cd912f432e751"
+ },
+ {
+  "path": "music/SelectCard.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/SelectCard.mp3",
+  "offset": 0,
+  "length": 273741,
+  "deflate": false,
+  "size": 273741,
+  "sha256": "a3419f0ef65701e99b080413b0ccb00401a4298d71f7caf6b6d1e2f1af9256fe"
+ },
+ {
+  "path": "music/UltimateBattle.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/UltimateBattle.mp3",
+  "offset": 0,
+  "length": 5679019,
+  "deflate": false,
+  "size": 5679019,
+  "sha256": "54bb6afb01a37240cca3211baecf68612105c361de9cbce7f6acff9b6085dddb"
+ },
+ {
+  "path": "music/loon.mp3",
+  "url": "https://raw.githubusercontent.com/Teyliu/PVZF-Translation/f7e8b5922ac7233f16afdcc653842e3966d6a5e7/PvZ_Fusion_Translator/%5BCustom%20Audios%5D/loon.mp3",
+  "offset": 0,
+  "length": 5402121,
+  "deflate": false,
+  "size": 5402121,
+  "sha256": "7cb8c4749a2a83f99a6986dde089d38b1c3ba3f8f5136cf2d4f9852ff6e7127a"
+ }
+]

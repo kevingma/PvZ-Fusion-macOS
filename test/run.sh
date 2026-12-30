@@ -6,12 +6,11 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 SDL_INCLUDE="${SDL_INCLUDE:-$(brew --prefix)/include}"
-APP="build/PvZ Fusion 4.2.app"
+APP="${APP:-build/PvZ Fusion 4.2.app}"
 TEST="$PWD/build/test"
 mkdir -p "$TEST/home/Library/Application Support"
-[ -d "$TEST/test.app" ] || cp -cR "$APP" "$TEST/test.app"
+rsync -a --delete "$APP/" "$TEST/test.app/"
 C="$TEST/test.app/Contents"
-cp "$APP/Contents/MacOS/pvzf-macos" "$C/MacOS/"
 cc -O1 -dynamiclib -arch arm64 -mmacosx-version-min=12.0 -I"$SDL_INCLUDE" -framework AppKit -lobjc -install_name @executable_path/../Frameworks/libpvzkeys.dylib \
     -o "$C/Frameworks/libpvzkeys.dylib" test/test.c "$C/Frameworks/"{libSDL2-2.0.0,libEGL,libGLESv2}.dylib
 plutil -replace CFBundleIdentifier -string local.pvzf-macos.test "$C/Info.plist"
