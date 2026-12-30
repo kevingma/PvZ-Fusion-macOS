@@ -65,6 +65,7 @@ These are the game's own and haven't changed:
 
 - It has been played on one Mac, mostly in the early Adventure levels. Later levels and the special modes are less tested. In a mini-game without seed packets, the number keys and C are left alone.
 - The original port's **View → Fusion Shortcuts** (hold Option or Shift while planting) is greyed out, because it only works on 4.0.5.
+- **View → Fan Music** has no tracks for the main menu and the Zen Garden, which the original port has.
 - The update check at start is turned off for this app, because it would offer the original 4.0.5.
 - This fork is for the Mac only. For iPhone, use the original.
 
@@ -109,7 +110,7 @@ This makes `build/PvZ Fusion 4.2.app`. `./release.sh` also makes the installer, 
 - **PvZ Fusion**: the original Chinese fan-made game, by its authors. All game content and assets belong to them.
 - **English translation**: the 4.2 Android version is from [Tproplay/Pvz-Fusion-Translation-Lite](https://github.com/Tproplay/Pvz-Fusion-Translation-Lite), with text from [Teyliu/PVZF-Translation](https://github.com/Teyliu/PVZF-Translation), which is under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This fork changes the key names in that text.
 - **ELF loader** in the port: based on the Nintendo Switch port [ChanseyIsTheBest/pvz_fusion_en_nx](https://github.com/ChanseyIsTheBest/pvz_fusion_en_nx), with code by Andy Nguyen and fgsfds.
-- **Fan music**: by Rollerlhite, Xabdi and Laura Shigihara, downloaded from [Teyliu/PVZF-Translation](https://github.com/Teyliu/PVZF-Translation). [The full list](port/FanMusicCredits.txt).
+- **Fan music**: by Xabdi, with the original game's soundtrack by Laura Shigihara, downloaded from [Teyliu/PVZF-Translation](https://github.com/Teyliu/PVZF-Translation). [The full list](port/FanMusicCredits.txt).
 - **The View menu extras** in the port: see [the original's credits](https://github.com/ganiyevuz/PvZ-Fusion-macOS#credits).
 
 ## License
